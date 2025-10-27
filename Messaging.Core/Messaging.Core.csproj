@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	  <!-- Metadatos NuGet internos (para publicar como paquete privado después) -->
+	  <PackageId>EventShop.Messaging.Core</PackageId>
+	  <Version>1.0.0</Version>
+	  <Authors>EventShop</Authors>
+	  <Company>EventShop</Company>
+	  <Description>
+		  Core messaging contracts and primitives for EventShop microservices.
+		  Clean Architecture safe: no infrastructure deps.
+	  </Description>
+	  <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+	  <RepositoryUrl>https://github.com/RodolfoDevApp/EventShop.Messaging</RepositoryUrl>
+	  <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+</Project>

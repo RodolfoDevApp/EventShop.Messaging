@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	  <!-- Metadatos NuGet internos -->
+	  <PackageId>EventShop.Messaging.RabbitMQ</PackageId>
+	  <Version>1.0.0</Version>
+	  <Authors>EventShop</Authors>
+	  <Company>EventShop</Company>
+	  <Description>
+		  RabbitMQ-based IEventBus implementation for EventShop microservices:
+		  durable queues, retry, DLQ, manual ack, MediatR integration.
+	  </Description>
+	  <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+	  <RepositoryUrl>https://github.com/RodolfoDevApp/EventShop.Messaging</RepositoryUrl>
+	  <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="13.1.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.10" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="9.0.10" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="9.0.10" />
+    <PackageReference Include="RabbitMQ.Client" Version="6.8.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Messaging.Core\Messaging.Core.csproj" />
+  </ItemGroup>
+
+</Project>
