@@ -55,3 +55,6 @@ _ReSharper*/
 *.svclog
 *.vscode
 .vscode/
+
+# No subir credenciales del feed privado de GitHub Packages
+nuget.config

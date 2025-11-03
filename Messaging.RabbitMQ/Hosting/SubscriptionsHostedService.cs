@@ -27,9 +27,19 @@ namespace Messaging.RabbitMQ.Hosting
         public async Task StartAsync(CancellationToken cancellationToken)
         {
             _logger.LogInformation("Starting RabbitMQ subscriptions...");
-            await _bus.StartConsumersAsync(cancellationToken);
-            _logger.LogInformation("RabbitMQ subscriptions started.");
+
+            try
+            {
+                await _bus.StartConsumersAsync(cancellationToken);
+                _logger.LogInformation("RabbitMQ subscriptions started.");
+            }
+            catch (Exception ex)
+            {
+                // En teoría ya no debería lanzar, pero por si acaso.
+                _logger.LogError(ex, "RabbitMQ subscriptions failed to start, continuing without consumers.");
+            }
         }
+
 
         public Task StopAsync(CancellationToken cancellationToken)
         {

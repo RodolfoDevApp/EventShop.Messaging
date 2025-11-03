@@ -13,8 +13,8 @@ namespace Messaging.Core.Primitives
     // sin acoplarse a mi base de datos ni a mis modelos internos.
     public abstract class Event : Message
     {
-        // RoutingKey opcional. Si null, el bus usará un
-        // default basado en el nombre del tipo.
-        public virtual string? RoutingKey => null;
+        // Ahora las clases hijas pueden asignarla en su ctor,
+        // pero sigue siendo solo lectura hacia afuera.
+        public virtual string? RoutingKey { get; protected init; }
     }
 }

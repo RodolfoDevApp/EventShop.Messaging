@@ -6,7 +6,7 @@
     <Nullable>enable</Nullable>
 	  <!-- Metadatos NuGet internos (para publicar como paquete privado después) -->
 	  <PackageId>EventShop.Messaging.Core</PackageId>
-	  <Version>1.0.0</Version>
+	  <Version>1.0.2</Version>
 	  <Authors>EventShop</Authors>
 	  <Company>EventShop</Company>
 	  <Description>
