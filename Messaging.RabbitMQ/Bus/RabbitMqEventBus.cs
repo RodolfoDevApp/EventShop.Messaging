@@ -187,6 +187,16 @@ namespace Messaging.RabbitMQ.Bus
             var exchange = _options.ResolveExchange();
             var routingKey = ResolveRoutingKey(typeof(TEvent), @event.RoutingKey);
 
+            // 👇 LOG CLAVE
+            _logger.LogInformation(
+                "[{Service}] RabbitMQ publish: exchange={Exchange} rk={RoutingKey} eventType={EventType} eventRoutingKeyProp={EventRoutingKey}",
+                _options.ServiceName,
+                exchange,
+                routingKey,
+                typeof(TEvent).Name,
+                @event.RoutingKey
+            );
+
             // Serializamos el evento como JSON UTF8
             var body = JsonSerializer.SerializeToUtf8Bytes(
                 @event,
